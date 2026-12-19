@@ -1,0 +1,9 @@
+{
+  "repository": "https://git.taumc.org/embeddedt/celeritas.git",
+  "branch": "stonecutter",
+  "reviewed": "22de326e5411c9a74a48179822a5b591c2efaec2",
+  "base": "2.6",
+  "observed": "2026-12-19",
+  "latest_web_head": "5925263e72109663e344bcd1b03565bb86b2a548",
+  "latest_web_head_status": "observed, not reviewed; direct official Git retrieval returned HTTP 403"
+}

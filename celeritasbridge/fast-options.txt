@@ -1,0 +1,36 @@
+# section | config key | control | default | min | max | step | caption
+workers|globalExecutorParallelism|slider|cpu|1|32|1|Worker threads
+workers|threadedWorldGen.enabled|bool|cpu3||||Generate chunks on worker threads
+workers|threadedWorldGen.allowThreadedFeatures|bool|true||||Parallel feature placement
+workers|threadedWorldGen.reduceLockRadius|bool|true||||Smaller region locks
+workers|threadedWorldGen.asyncScheduling|bool|true||||Schedule generation asynchronously
+workers|threadedLighting.enabled|bool|true||||Parallel lighting
+workers|maxViewDistance|slider|32|32|125|1|Maximum view distance
+storage|ioSystem.async|bool|true||||Asynchronous chunk I/O
+storage|ioSystem.replaceImpl|bool|cpu2||||Replace chunk I/O implementation
+storage|ioSystem.optimizations|bool|true||||Optimize chunk I/O
+storage|ioSystem.serializeBlockEntitiesOnMainThread|bool|true||||Serialize block entities on the main thread
+storage|ioSystem.fireForgeChunkDataEvents|bool|true||||Fire Forge chunk data events
+storage|ioSystem.forgeChunkDataEventsOnMainThread|bool|true||||Deliver Forge chunk events on the main thread
+cache|ioSystem.chunkDataCacheSoftLimit|slider|8192|512|32768|512|Chunk cache soft limit
+cache|ioSystem.chunkDataCacheLimit|slider|32768|1024|65536|1024|Chunk cache hard limit
+cache|ioSystem.chunkStreamVersion|slider|-1|-1|3|1|Chunk stream format
+scheduling|generalOptimizations.optimizeScheduling|bool|true||||Optimize tick scheduling
+scheduling|generalOptimizations.optimizeAsyncChunkRequest|bool|true||||Optimize asynchronous chunk requests
+scheduling|generalOptimizations.reduceAllocations|bool|true||||Reduce temporary allocations
+scheduling|generalOptimizations.overrideModernFixWorldGenAllocations|bool|true||||Override ModernFix worldgen allocation changes
+scheduling|generalOptimizations.midTickChunkTasksInterval|sliderDisabledAtZero|100000|0|1000000|10000|Mid-tick work interval (ns)
+saving|generalOptimizations.autoSave.mode|cycling|VANILLA||||Autosave policy
+saving|generalOptimizations.autoSave.delay|slider|20000|1000|120000|1000|Autosave delay (ms)
+generation|vanillaWorldGenOptimizations.enabled|bool|true||||Optimize vanilla generation
+generation|vanillaWorldGenOptimizations.optimizeAquifer|bool|true||||Optimize aquifers
+generation|vanillaWorldGenOptimizations.useEndBiomeCache|bool|true||||Cache End biomes
+generation|vanillaWorldGenOptimizations.optimizeRandomInstances|bool|true||||Optimize random number instances
+fixes|fixes.generalThreadingIssues|bool|true||||General threading fixes
+fixes|fixes.chunkIoThreadingIssues|bool|true||||Chunk I/O threading fixes
+fixes|fixes.worldGenThreadingIssues|bool|true||||World generation threading fixes
+fixes|fixes.vanillaWorldGenBugs|bool|true||||Vanilla generation fixes
+fixes|fixes.disableLoggingShutdownHook|bool|true||||Disable logging shutdown hook
+fixes|fixes.enforceSafeWorldRandomAccess|bool|false||||Require thread-safe world random access
+recovery|ioSystem.gcFreeChunkSerializer|bool|false||||Low-allocation chunk serializer
+recovery|ioSystem.recoverFromErrors|bool|true||||Recover from chunk I/O errors

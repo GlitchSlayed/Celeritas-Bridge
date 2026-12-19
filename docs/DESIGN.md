@@ -1,0 +1,44 @@
+# Design and review boundaries
+
+## Discovery comes first
+
+The shared [Celeritas build settings](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/gradle.properties) assign the mod ID `embeddium`, used by both its [Forge-family template](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/src/main/resources/META-INF/mods.toml) and [Fabric template](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/src/main/resources/fabric.mod.json). That does not imply Sodium or old Embeddium API compatibility. Never supply a competing renderer ID. Native loader metadata, version ranges and conflicts are significant; a generic permissive alias cannot supply an API.
+
+See [Forge mod files](https://docs.minecraftforge.net/en/1.20.1/gettingstarted/modfiles/), [NeoForge mod files](https://docs.neoforged.net/docs/1.21.1/gettingstarted/modfiles/), and [Fabric dependency overrides](https://docs.fabricmc.net/players/troubleshooting/dependency-overrides). Although Fabric permits external overrides, none is emitted here. An override does not create missing classes and can silently activate other integrations. [Mixin's plugin contract](https://github.com/SpongePowered/Mixin/blob/master/src/main/java/org/spongepowered/asm/mixin/extensibility/IMixinConfigPlugin.java) controls the host configuration; it cannot reliably veto arbitrary foreign mixins. No late classloader trick is used.
+
+## Three outcomes
+
+1. **Omit a proven workaround.** The only omission is the exact fix-only Veil Sodium Fix 1.0.4 on NeoForge 1.21.1. The rule verifies package, config, plugin, both anchors and their class literals, and corresponding renderer evidence. It drops no individual feature from an otherwise functional mod. A missing target alone is never sufficient.
+2. **Adapt a feature.** Match exact input SHA, mod ID, version and game/loader. Compare affected member descriptors, interface/class kind, visibility and invocation shape with the official build. Include typed hooks where a simple rename cannot preserve semantics. Re-open and compare output contents, and refuse to publish a profile without the companion classes. This does not guarantee third-party mixin order, other coremods, GPU behavior or gameplay correctness.
+3. **Untouched / unsupported.** Return explicit missing-owner and dependency notes where possible. Unknown, signed, repacked or mismatched bytes cannot be rewritten. Retain-only profiles copy unchanged inputs after separate validation. The experimental FastChunkGen probe is opt-in with a user-supplied local hash, not an official release fingerprint. A blocked build never falls back to 2.5.
+
+## Layout
+
+- `targets.json`, `settings.gradle.kts`, `client/stonecutter.gradle.kts`: six nodes using the same Stonecutter generation as [the upstream controller](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/stonecutter.gradle.kts). The stable branch ID is not a permanent version pin; `upstream.json` stores the observed commit.
+- `bridge.py`, `celeritasbridge/`: Python standard-library CLI. Build mode checks the remote ref before fetching, after cloning and before output publication. Inputs are read into bounded snapshots. Output is staged separately, archive paths are validated, and unchanged entries are compared as decompressed bytes. The old archive is never opened for writing.
+- `client/src/main/java/`, `platform/`: Java 8-compatible shared consistency guard and tiny per-loader entrypoints. The guard compares selected class resources against build-time witnesses. It is defense against accidental mixing of profiles, **not** a signature check or an early dependency override.
+- `adapters/coo/`: quality-page binding, light adapter, public cached sprite call. The only method-handle lookup uses the public 1.20.1 sprite method, checked during staging. CoO uses an older two-argument light merge, so the extra independent emission parameter is zero. Celeritas's `CommonVertexAttribute` still owns constants, but their values and the format lookup descriptors are Mojang `VertexFormatElement` objects.
+- `adapters/sspb/`: The settings listener binds SSPB's existing config to the public Celeritas options API. A settings-only marker enables registration. There are no companion renderer mixins or access transformers, and the package validator rejects retired lighting mixin classes or config. Original vanilla hooks remain in the local SSPB derivative.
+- `celeritasbridge/profiles.py`: The standard addon registry. The separate opt-in native handoff is in `celeritasbridge/wheels.py`; see [the wheel guide](WHEELS.md). CoO and Cable use exact constant-pool edits without changing method instructions. SSPB replaces its Sodium settings registration and intentionally drops the Sodium renderer lighting hook; the old classes are left unreferenced in the local derivative.
+- The report records SHA-256 digests of inputs and staged JARs. Hashes constrain accidental version drift. They are not proof of a trustworthy publisher. Keep all third-party JARs local and follow each project's terms.
+
+## Modern third-party hooks
+
+The independent NeoForge replay in [ADAPTERS.md](ADAPTERS.md) checks each exact renderer anchor and companion method. These profiles only change the original pinned addon's own list of registered renderer mixins and add an exact bridge dependency. The compiled companion registers only selected, presence-bound replacement hooks.
+
+The [0.6 integrations](INTEGRATIONS-0.6.md) add exact multi-host Flywheel handling, typed visual offsets and fluid hooks, settings companions, conditional sprite lookup and evidence-based Fabric candidates. `world_hooks.py` verifies typed live locals and invocation order. `packscan.py` follows declared nested dependencies and separates foreign metadata from installed providers. `survey.py` compares later local snapshots without automatically widening any transformation rule.
+
+## Adding a profile
+
+Use an original lawful copy of a stock addon for the exact MC and loader, audit it, and record identity plus SHA-256. Inspect the annotation, target method, instruction and plugin logic. If it implements a feature, add a typed adapter and tests, not an exclusion. If a workaround is truly redundant, document the upstream behavior and require positive evidence that distinguishes it from a missing feature. Preserve independent gates, configuration, accessors, alternate paths, signatures and dependencies. Add negative controls for an adjacent version, wrong loader, changed targets and unexpected JAR entries. No external profiles are dynamically executed.
+
+For a new Celeritas commit, compare the relevant source and build scripts, verify branch head and project base, update the pin, repeat offline regressions and run the full affected loader/game matrix. The CLI refuses to silently use yesterday's build if HEAD has moved.
+
+## Current source cross-checks
+
+These primary-source inspections are distinct from the historical binary regressions. Links follow the official branch; the snapshot ID belongs in the build report.
+
+- [VertexBufferWriter](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/src/main/modern_java/org/embeddedt/embeddium/api/vertex/buffer/VertexBufferWriter.java), [CommonVertexAttribute](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/src/main/modern_java/org/embeddedt/embeddium/api/vertex/attributes/CommonVertexAttribute.java), and [VertexFormatDescription](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/src/main/modern_java/org/embeddedt/embeddium/api/vertex/format/VertexFormatDescription.java): the writer API remains, but attributes are Mojang values and the format service accepts those values.
+- [ModelQuadView](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/common/src/main/java/org/embeddedt/embeddium/impl/model/quad/ModelQuadView.java) and [ModelQuadUtil](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/common/src/main/java/org/embeddedt/embeddium/impl/util/ModelQuadUtil.java): Celeritas returns an opaque sprite, a renderer-specific light face and supports the three-argument light merge.
+- [ChunkMeshEvent](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/src/main/java/org/embeddedt/embeddium/api/ChunkMeshEvent.java) and [MeshAppender](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/modern/src/main/java/org/embeddedt/embeddium/api/MeshAppender.java): the event bus namespace has moved, but the facade callback still has section origin, world view and vertex consumer provider.
+- [OptionPageConstructionEvent](https://git.taumc.org/embeddedt/celeritas/src/branch/stonecutter/common/src/main/java/org/taumc/celeritas/api/OptionPageConstructionEvent.java): the event supports adding an options group. The original config classes remain authoritative for settings and persistence.

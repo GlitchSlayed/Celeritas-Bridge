@@ -1,0 +1,85 @@
+Celeritas Bridge 0.6.0 | December 19, 2026 | Offline only
+Historical renderer fixtures, unmodified stock inputs and test doubles as specified in TESTS.md.
+No release build, Mixin application or game launch.
+
+..................................
+----------------------------------------------------------------------
+Ran 34 tests in 0.717s
+
+OK
+Enigmatica 6 1.13.0 1.16.5-forge 359 records
+Enigmatica 8 2.5.1 1.18.2-forge 297 records
+Monifactory 0.14.0 1.20.1-forge 223 records
+All of Fabric 7 2.5.3 1.20.1-fabric 411 records
+Fabulously Optimized 5.4.1 1.20.1-fabric 48 records
+Fabulously Optimized 6.5.0 1.21.1-fabric 48 records
+Enigmatica 10 1.33.0 1.21.1-neoforge 313 records
+Create: Above and Beyond 1.3 1.16.5-forge 136 records
+All the Mods 9 main, Forge 47.4.0 1.20.1-forge 433 records
+All the Mods 10 main, NeoForge 21.1.268 1.21.1-neoforge 494 records
+Adrenaline 26.6.0+mc1.20.1.fabric 1.20.1-fabric 30 records
+Adrenaline 26.5.1+mc1.21.1.fabric 1.21.1-fabric 30 records
+Additive 26.6.0+mc1.20.1.fabric 1.20.1-fabric 62 records
+Additive 26.6.0+mc1.21.1.fabric 1.21.1-fabric 61 records
+2945 pack records; not distinct mods or client tests
+READ-ONLY HISTORICAL REGRESSION. Not a loader launch or a release build.
+Historical API reference 17b94c2001f16cac149c496f41c9033f78acfe6f1a9a61ebbc44495fa7bcb75e
+Guard positive + 3 refusals
+65536 light merges through the real renderer helper
+  CoO: 13 class symbol tables, 48 renderer/bridge symbols, unchanged mixin list
+  Cable Facades: one class symbol table, seven renderer symbols
+  SSPB: settings-only; legacy Sodium lighting hook disabled; three common hooks retained
+  Veil Sodium Fix: two precise anchors checked; no derivative
+Historical API reference c6c6c1dd9e3c388a613f207505e0bccc483bac74fd76eca0420621f1a8664651
+Guard positive + 3 refusals
+65536 light merges through the real renderer helper
+  CoO: 13 class symbol tables, 48 renderer/bridge symbols, unchanged mixin list
+  Cable Facades: one class symbol table, seven renderer symbols
+  SSPB: settings-only; legacy Sodium lighting hook disabled; three common hooks retained
+  Veil Sodium Fix: two precise anchors checked; no derivative
+Historical checks complete. Full NeoForge, Forge, Fabric and client launches remain separate.
+Historical ABI tests only. Neither reference can pass a release build.
+Six diagnostic states passed (no graphics API initialization)
+14 native Flywheel symbols, four event symbols, five mixin target owners and four shader assets
+Exact Create retained byte-for-byte; no standalone Colorwheel staged; provider conflicts declared
+Simulated no-remapper path: six constants changed in one nested class; both archives verified
+Rejected missing integrated backend, duplicate provider, wrong loader, dependent addon and repack
+copycats 3.0.11+mc.1.21.1-neoforge : exact cfg migration; 2 stock renderer hooks replaced, 2 bridge hooks, unrelated entries unchanged
+moreculling 1.0.11 : exact cfg migration; 1 stock renderer hooks replaced, 2 bridge hooks, unrelated entries unchanged
+fwa 1.3.10 : exact cfg migration; 1 stock renderer hooks replaced, 1 bridge hooks, unrelated entries unchanged
+All three profiles coexist with the wheel handoff; SSPB renderer lighting remains absent
+Missing renderer anchors and repacked addon fixtures refused
+EMF 3.3.16: seven layout witnesses, two reflective constants replaced; code unchanged; layout drift refused
+FPS Cap Fix 1.0.37: exact MAX_FRAMERATE row, stock range/parser/limiter and mixin bytes preserved
+ETF's legacy target is not called by the archived fast-render model mixin. The separate ETF regression checks the actual route.
+No loader, GPU, current upstream compile or interactive UI validation
+Live cuboid writer and vanilla fallback anchored; only one stock ModelPart registration replaced
+EMF+ETF generated together; stale layout, altered stock file and legacy renderer alias refused
+12 adapter references verified against the exact ETF JAR
+Ten isolated adapter behavior scenarios passed; no transformed client or GPU was run.
+Linked unique symbols: {'renderer': 41, 'cwb': 9, 'fcg(double)': 6}
+CWB: one row, four modes, cancellation, persistence, disabled/duplicate/non-target guards
+FastChunkGen synthetic: 35 controls, 8 groups, de-duplication, restart flags, CPU thresholds, typed writes, reset, clamp, sentinel and enum fallback
+Actual Bits pass holder: two stages, exactly once, nested state and throwing renderer cleanup
+Seamless: General-only option, OptiFine suppression, deferred write + save on simulated vanilla endpoint
+ATM10: six matching JAR fingerprints (Create, Copycats+, Iris, Colorwheel, ImmediatelyFast, ModernFix); not a renderer combination
+Bits: incomplete dependency folder refused before Git; real Sable embeds conflicting Veil
+3 exact hosts; 1.0.6 and 1.0.7-49 checked; native and simulated direct route; duplicates refused
+Terrain, Bits, Seamless, ETF 7.2.8: exact edits only; REMI 4.9.0+4.9.2 native + simulated missing alias
+12 adapter references verified against the exact ETF JAR
+Ten isolated adapter behavior scenarios passed; no transformed client or GPU was run.
+Six platform entrypoints + shared Guard compile with loader doubles at target bytecode 8/17/21
+1.20.1-fabric mapped doubles: two pinned inputs, writer/format/shader gate, correct metadata, cross-loader refusal
+1.21.1-fabric mapped doubles: two pinned inputs, writer/format/shader gate, correct metadata, cross-loader refusal
+Instance: 237 direct, 399 including nested, 13 exact profile candidates; Sable/Veil edge confirmed
+Instance: 238 direct, 419 including nested, 14 exact profile candidates; Sable/Veil edge confirmed
+Polytone local view + fallback; Lumisene 9 height, 12 AO and 3072 vertex-light checks, isolated callbacks
+Polytone + Supplementaries: actual stock classes untouched, one config hook replaced each; missing local table and repacks refused
+voxy 58 renderer members, 22 owners; required Sodium: [0.8.12,0.9)
+betterblockentities 70 renderer members, 18 owners; required Sodium: [0.8.12,)
+reeses_sodium_options 130 renderer members, 36 owners; required Sodium: [0.8.15+mc1.21.1]
+sodium_extra 86 renderer members, 27 owners; required Sodium: [0.8.15+mc1.21.1]
+immediatelyfast 0 renderer members, 0 owners; required Sodium: None
+modernfix 0 renderer members, 0 owners; required Sodium: None
+Veil 4.3.2 declares Embeddium/Celeritas conflicts, 73 external renderer members
+Veil 4.5.2 declares Embeddium/Celeritas conflicts, 73 external renderer members

@@ -1,0 +1,13 @@
+/.gradle/
+/work/
+/build/
+/client/build/
+/client/versions/
+__pycache__/
+*.class
+*.jar
+*.zip
+.venv/
+.idea/
+.vscode/
+javac.*.args

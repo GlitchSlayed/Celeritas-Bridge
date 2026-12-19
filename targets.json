@@ -1,0 +1,8 @@
+{
+  "1.20.1-forge":    {"java":17, "loader":"47", "platform":"47.3.0"},
+  "1.16.5-forge":    {"java":8,  "loader":"36", "platform":"36.2.39"},
+  "1.18.2-forge":    {"java":17, "loader":"40", "platform":"40.2.21"},
+  "1.20.1-fabric":   {"java":17, "loader":"0.20.1", "platform":"0.20.1"},
+  "1.21.1-fabric":   {"java":21, "loader":"0.20.1", "platform":"0.20.1"},
+  "1.21.1-neoforge": {"java":21, "loader":"4", "platform":"21.1.268"}
+}

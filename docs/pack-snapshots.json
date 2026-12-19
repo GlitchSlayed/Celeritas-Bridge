@@ -1,0 +1,1228 @@
+[
+  {
+    "name": "Enigmatica 6",
+    "version": "1.13.0",
+    "target": "1.16.5-forge",
+    "source": "https://raw.githubusercontent.com/EnigmaticaModpacks/Enigmatica6/master/MODLIST.md",
+    "local": "en6.md",
+    "format": "curseforge-modlist",
+    "records": 359,
+    "normalized_sha256": "94e901f52b33926d160e00d2d2c5a203ac7fe7610f1f5f2cf87743623f83728f",
+    "leads": [
+      {
+        "identity": "cf:codechicken-lib-1-8:3681973",
+        "filename": "CodeChickenLib-1.16.5-4.0.7.445-universal.jar",
+        "project": "codechicken-lib-1-8",
+        "lead": "model-api-test"
+      },
+      {
+        "identity": "cf:create:3536025",
+        "filename": "create-mc1.16.5_v0.3.2g.jar",
+        "project": "create",
+        "lead": "inspect-nested"
+      },
+      {
+        "identity": "cf:ctm:3137659",
+        "filename": "CTM-MC1.16.1-1.1.2.6.jar",
+        "project": "ctm",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "cf:entity-culling:4632118",
+        "filename": "EntityCulling-1.16.5-2.1.7.jar",
+        "project": "entity-culling",
+        "lead": "entity-visibility-test"
+      },
+      {
+        "identity": "cf:ferritecore:4074330",
+        "filename": "ferritecore-2.1.1-forge.jar",
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "cf:flywheel:3535459",
+        "filename": "flywheel-1.16-0.2.5.jar",
+        "project": "flywheel",
+        "lead": "wheel-provider"
+      },
+      {
+        "identity": "cf:fusion-connected-textures:7358277",
+        "filename": "fusion-1.2.11c-forge-mc1.16.jar",
+        "project": "fusion-connected-textures",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "cf:supplementaries:4967874",
+        "filename": "supplementaries-1.16.5-0.18.5.jar",
+        "project": "supplementaries",
+        "lead": "block-entity-test"
+      }
+    ],
+    "unmapped": 351
+  },
+  {
+    "name": "Enigmatica 8",
+    "version": "2.5.1",
+    "target": "1.18.2-forge",
+    "source": "https://raw.githubusercontent.com/EnigmaticaModpacks/Enigmatica8/master/MODLIST.md",
+    "local": "en8.md",
+    "format": "curseforge-modlist",
+    "records": 297,
+    "normalized_sha256": "a5ffc3a939a2d5860ecc41d475ac258fd2624b25dddba41621a3c63df6a5f985",
+    "leads": [
+      {
+        "identity": "cf:codechicken-lib-1-8:4376774",
+        "filename": "CodeChickenLib-1.18.2-4.1.3.480-universal.jar",
+        "project": "codechicken-lib-1-8",
+        "lead": "model-api-test"
+      },
+      {
+        "identity": "cf:create:4371807",
+        "filename": "create-1.18.2-0.5.0.i.jar",
+        "project": "create",
+        "lead": "inspect-nested"
+      },
+      {
+        "identity": "cf:ctm:3933537",
+        "filename": "CTM-1.18.2-1.1.5+5.jar",
+        "project": "ctm",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "cf:entityculling:4406217",
+        "filename": "entityculling-forge-1.6.1-mc1.18.2.jar",
+        "project": "entityculling",
+        "lead": "entity-visibility-test"
+      },
+      {
+        "identity": "cf:ferritecore:4074294",
+        "filename": "ferritecore-4.2.2-forge.jar",
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "cf:flywheel:4341461",
+        "filename": "flywheel-forge-1.18.2-0.6.8.a.jar",
+        "project": "flywheel",
+        "lead": "wheel-provider"
+      },
+      {
+        "identity": "cf:supplementaries:4381350",
+        "filename": "supplementaries-1.18.2-1.5.16.jar",
+        "project": "supplementaries",
+        "lead": "block-entity-test"
+      }
+    ],
+    "unmapped": 290
+  },
+  {
+    "name": "Monifactory",
+    "version": "0.14.0",
+    "target": "1.20.1-forge",
+    "source": "https://raw.githubusercontent.com/Omicron-Industries/Monifactory/0.14.0/manifest.json",
+    "local": "moni.json",
+    "format": "curseforge-manifest",
+    "records": 223,
+    "normalized_sha256": "84ff63599a86046a78a706c443f3536d0bfa556d5e6400465c5cb4759ed5eb37",
+    "leads": [
+      {
+        "identity": "cf:686911:8348481",
+        "required": true,
+        "project": "immediatelyfast",
+        "lead": "batching-test"
+      },
+      {
+        "identity": "cf:908741:5681725",
+        "required": true,
+        "project": "embeddium",
+        "lead": "renderer"
+      },
+      {
+        "identity": "cf:448233:9100267",
+        "required": true,
+        "project": "entityculling",
+        "lead": "entity-visibility-test"
+      },
+      {
+        "identity": "cf:429235:4810975",
+        "required": true,
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "cf:790626:9309378",
+        "required": true,
+        "project": "modernfix",
+        "lead": "renderer-interaction-test"
+      },
+      {
+        "identity": "cf:581495:6020952",
+        "required": true,
+        "project": "oculus",
+        "lead": "shader-provider"
+      },
+      {
+        "identity": "cf:242818:8491810",
+        "required": true,
+        "project": "codechicken-lib-1-8",
+        "lead": "model-api-test"
+      }
+    ],
+    "unmapped": 216
+  },
+  {
+    "name": "All of Fabric 7",
+    "version": "2.5.3",
+    "target": "1.20.1-fabric",
+    "source": "https://raw.githubusercontent.com/TeamAOF/All-of-Fabric-7/main/MODLIST.md",
+    "local": "aof7.md",
+    "format": "curseforge-modlist",
+    "records": 411,
+    "normalized_sha256": "4b6009ff85b3d9479a2b29347ec643095e72cfacd2e3d380e168cb2aad681c74",
+    "leads": [
+      {
+        "identity": "cf:copycats:5593244",
+        "filename": "copycats-2.1.2+mc.1.20.1-fabric.jar",
+        "project": "copycats",
+        "lead": "tint-and-occlusion-test"
+      },
+      {
+        "identity": "cf:create-fabric:5245234",
+        "filename": "create-fabric-0.5.1-f-build.1417+mc1.20.1.jar",
+        "project": "create-fabric",
+        "lead": "inspect-nested"
+      },
+      {
+        "identity": "cf:embeddium:5522040",
+        "filename": "embeddium-fabric-0.3.25+mc1.20.1.jar",
+        "project": "embeddium",
+        "lead": "renderer"
+      },
+      {
+        "identity": "cf:ferritecore-fabric:4810977",
+        "filename": "ferritecore-6.0.1-fabric.jar",
+        "project": "ferritecore-fabric",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "cf:fusion-connected-textures:5129312",
+        "filename": "fusion-1.1.1-fabric-mc1.20.1.jar",
+        "project": "fusion-connected-textures",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "cf:immediatelyfast:5672336",
+        "filename": "ImmediatelyFast-Fabric-1.2.21+1.20.4.jar",
+        "project": "immediatelyfast",
+        "lead": "batching-test"
+      },
+      {
+        "identity": "cf:irisshaders:5485649",
+        "filename": "iris-1.7.2+mc1.20.1.jar",
+        "project": "irisshaders",
+        "lead": "shader-provider"
+      },
+      {
+        "identity": "cf:modernfix:5676012",
+        "filename": "modernfix-fabric-5.19.4+mc1.20.1.jar",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test"
+      },
+      {
+        "identity": "cf:supplementaries:5676066",
+        "filename": "supplementaries-1.20-2.8.17-fabric.jar",
+        "project": "supplementaries",
+        "lead": "block-entity-test"
+      }
+    ],
+    "unmapped": 402
+  },
+  {
+    "name": "Fabulously Optimized",
+    "version": "5.4.1",
+    "target": "1.20.1-fabric",
+    "source": "https://raw.githubusercontent.com/Fabulously-Optimized/fabulously-optimized/main/Packwiz/1.20.1/index.toml",
+    "local": "fo20.toml",
+    "format": "packwiz",
+    "records": 48,
+    "normalized_sha256": "95296a51acc7531a6742e8d3d74082fe9d72980c28e87316e6642f55ad9c56b4",
+    "leads": [
+      {
+        "identity": "mods/continuity.pw.toml:0df36c7ab65799c56328fde708998a721ab2add5a8072404c94d8b5ecad66fdb",
+        "filename": "mods/continuity.pw.toml",
+        "project": "continuity",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "mods/entityculling.pw.toml:676d42752de490a571af628b9a353885bcc30dcdb133d1fe32be4bb78ac4a01a",
+        "filename": "mods/entityculling.pw.toml",
+        "project": "entityculling",
+        "lead": "entity-visibility-test"
+      },
+      {
+        "identity": "mods/entity_model_features.pw.toml:6b87ceb674f0b5d095b74c69c2341a1ffead3aadb45d19f97d082799d99bba1e",
+        "filename": "mods/entity_model_features.pw.toml",
+        "project": "entity-model-features",
+        "lead": "entity-model"
+      },
+      {
+        "identity": "mods/entity_texture_features.pw.toml:5085d767f86648589568e82404d44c3c7eb7d0b619bd2f21566cd19ddfc622d8",
+        "filename": "mods/entity_texture_features.pw.toml",
+        "project": "entity-texture-features",
+        "lead": "entity-texture"
+      },
+      {
+        "identity": "mods/ferritecore.pw.toml:c895b10d9f5fda7098a2ca162639a850e9dfaeec43ff24fe09830f7491acc7c4",
+        "filename": "mods/ferritecore.pw.toml",
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "mods/immediatelyfast.pw.toml:e4f2d24cf50fbc3e0edbed72881b7b0fd154bf9cc4d5f8d1b388f1af10f730b3",
+        "filename": "mods/immediatelyfast.pw.toml",
+        "project": "immediatelyfast",
+        "lead": "batching-test"
+      },
+      {
+        "identity": "mods/indium.pw.toml:74302037e7ad7670973671237dbdea6dab5d2272500e073f9af641fe3878cb29",
+        "filename": "mods/indium.pw.toml",
+        "project": "indium",
+        "lead": "fabric-renderer-api",
+        "artifact": "indium-1.0.27+mc1.20.1.jar",
+        "modrinth_version": "Lue6O9z9",
+        "sha512": "c6e6627b8bb6a40497f27f86619ee5f17f68386f10585b4944e1aad01337a8f55be7401bc1824c69f94d755db3faaf16537b1d2d2cd282d24393d61df9b6fbef"
+      },
+      {
+        "identity": "mods/iris.pw.toml:58f1320962de6fea07bed58b6847cd1543db197029c3027e2d1688effc48d378",
+        "filename": "mods/iris.pw.toml",
+        "project": "iris",
+        "lead": "shader-provider",
+        "artifact": "iris-mc1.20.1-1.6.10.jar",
+        "modrinth_version": "DsjYuGMO",
+        "sha512": "db36743c97adc2f38497db7086c559f1b9a41d633340fefb9ee423ddb17cf11c86b4046d130f76d91fe8d41a24cc5071e4e83d4d8a460bfffdb6410aa9a9679d"
+      },
+      {
+        "identity": "mods/modernfix.pw.toml:351986c9cdc42f71eb1e19836280bd53c62964cd22468481536a537971daa78e",
+        "filename": "mods/modernfix.pw.toml",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test"
+      },
+      {
+        "identity": "mods/moreculling.pw.toml:2e0d757e7237216942c72bf8dbb8805ead00be6b9ab59b7933729101b171fe4a",
+        "filename": "mods/moreculling.pw.toml",
+        "project": "moreculling",
+        "lead": "occlusion-test",
+        "artifact": "moreculling-1.20.1-0.19.0.jar",
+        "modrinth_version": "Bu5pCvCn",
+        "sha512": "de1e00d14d0f682341863028fa970f929ced6b6cdc6f6105b99c0adb0b4be07c24f89ce95f256999acd4469590d40ddedeb41d6466d723d314ad16b6e456ebed"
+      },
+      {
+        "identity": "mods/reeses-sodium-options.pw.toml:54bd97fbd989c44cea0b9b2d3139e7a0c8ea60b5b6ede38b070c319ef404a660",
+        "filename": "mods/reeses-sodium-options.pw.toml",
+        "project": "reeses-sodium-options",
+        "lead": "settings-port",
+        "artifact": "reeses_sodium_options-1.6.5+mc1.20.1-build.95.jar",
+        "modrinth_version": "hCsMUZLa",
+        "sha512": "8f0e96ebf0d8f114f789b644b8360fce2fc260716af2b69ea352e96f01e0f4f2871ec0eb4b7f279f2b90117e30c55fa851eca3e39353fdebe03bfca7d2962c3a"
+      },
+      {
+        "identity": "mods/sodium-extra.pw.toml:d9c641d77187015d0941731a4a75c3e67265c7874e571840f47379c73a8eeb70",
+        "filename": "mods/sodium-extra.pw.toml",
+        "project": "sodium-extra",
+        "lead": "settings-and-render-port",
+        "artifact": "sodium-extra-0.5.1+mc1.20.1-build.112.jar",
+        "modrinth_version": "80a0J5Cn",
+        "sha512": "f22f22df15c494a428a8113739267ded3a7e2732158a8e948c115e278d9ffcfb9a94faa7ba3a37364318c895d9d43271ecc58a483b8e49e030394c60a5325c25"
+      },
+      {
+        "identity": "mods/sodium.pw.toml:556cc3fb58bffdab78a273d9699355e0b9176093ccbb41b9906ad36d3284851c",
+        "filename": "mods/sodium.pw.toml",
+        "project": "sodium",
+        "lead": "renderer",
+        "artifact": "sodium-fabric-mc1.20.1-0.5.3.jar",
+        "modrinth_version": "4OZL6q9h",
+        "sha512": "989dffbf494030a09d69004ff761aadd130ac1fbdd26d640c1dccb5dae6a48db24de812bdf75ae7ba373e8bbdd668300884f35f9ad85b25f168619e33218279b"
+      }
+    ],
+    "unmapped": 35
+  },
+  {
+    "name": "Fabulously Optimized",
+    "version": "6.5.0",
+    "target": "1.21.1-fabric",
+    "source": "https://raw.githubusercontent.com/Fabulously-Optimized/fabulously-optimized/main/Packwiz/1.21.1/index.toml",
+    "local": "fo21.toml",
+    "format": "packwiz",
+    "records": 48,
+    "normalized_sha256": "7721a0c3cb4ab68527d4ffb4ac01f12e50ecf44cfc4e07fd26b24ac332b624ff",
+    "leads": [
+      {
+        "identity": "mods/continuity.pw.toml:3cead5891bb39f564a7027109622607986208e79b9cdc4daa1349fc1d0e8b4db",
+        "filename": "mods/continuity.pw.toml",
+        "project": "continuity",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "mods/cubes-without-borders.pw.toml:a3f31789a9e455eb59b7f9b11b039f5eefe2a2214286f39483be890ed6ab77a0",
+        "filename": "mods/cubes-without-borders.pw.toml",
+        "project": "cubes-without-borders",
+        "lead": "fullscreen-settings"
+      },
+      {
+        "identity": "mods/entity_model_features.pw.toml:d8ace835667d5b2a78c30c4344b549e8f943acfa2a5bde9cba4cb094056e334b",
+        "filename": "mods/entity_model_features.pw.toml",
+        "project": "entity-model-features",
+        "lead": "entity-model"
+      },
+      {
+        "identity": "mods/entity_texture_features.pw.toml:6e5daacf71d677893a9b141af688c03f44ce4f6ada2654cce3ad560a351698c3",
+        "filename": "mods/entity_texture_features.pw.toml",
+        "project": "entity-texture-features",
+        "lead": "entity-texture"
+      },
+      {
+        "identity": "mods/entityculling.pw.toml:3521bafb3bc58657325798d6eb62562bef293e6373be2fc2f0fbfb3ac2449ba9",
+        "filename": "mods/entityculling.pw.toml",
+        "project": "entityculling",
+        "lead": "entity-visibility-test"
+      },
+      {
+        "identity": "mods/ferritecore.pw.toml:ff33ad0d73acaa759adefc5906653fe09cad80c0e092151e755fd01a37e8e619",
+        "filename": "mods/ferritecore.pw.toml",
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "mods/immediatelyfast.pw.toml:7a8db2f433f31e9dfce73abb50890f7263ffd3a307d30dcc90d9ab5211c2d841",
+        "filename": "mods/immediatelyfast.pw.toml",
+        "project": "immediatelyfast",
+        "lead": "batching-test"
+      },
+      {
+        "identity": "mods/iris.pw.toml:4a9a93b466be8018cd69a62275ffde60d4cab5b080ab2ee3e98c5a3861892fd0",
+        "filename": "mods/iris.pw.toml",
+        "project": "iris",
+        "lead": "shader-provider",
+        "artifact": "iris-fabric-1.8.8+mc1.21.1.jar",
+        "modrinth_version": "zsoi0dso",
+        "sha512": "2e6ba2ffa1e1a6799288245a7e0ac68ee8df1d41b98362189df58f535cae34fa9277801e4136633467341b7dae5be0e5c698011b480b3d91b66d3dd4f7567aa6"
+      },
+      {
+        "identity": "mods/modernfix.pw.toml:b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224",
+        "filename": "mods/modernfix.pw.toml",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test"
+      },
+      {
+        "identity": "mods/moreculling.pw.toml:0fc1cc33b8c28a719f7abe52074df2b39d33b41ddf26665f7c37d98d1c804dd2",
+        "filename": "mods/moreculling.pw.toml",
+        "project": "moreculling",
+        "lead": "occlusion-test",
+        "artifact": "moreculling-fabric-1.21.1-1.0.7.jar",
+        "modrinth_version": "y4J2jK6V",
+        "sha512": "780abe790ff8b6ecaf22527a0be632147263c9729abf5db6aa4c50aabee76c00fa8516d92f204064b3bae44bdfc1b94ffb8c86201f36152dae8311c7173501d5"
+      },
+      {
+        "identity": "mods/polytone.pw.toml:c721063b3afe83d2f4df4960888e8de083d4ce87a485380af36dc1dd71ff917e",
+        "filename": "mods/polytone.pw.toml",
+        "project": "polytone",
+        "lead": "tint-and-lighting-test"
+      },
+      {
+        "identity": "mods/reeses-sodium-options.pw.toml:ec82fc0dbba92b2fc9d8a970e7c3db2b5095b627763a8bc7b5f302c1f37aadf1",
+        "filename": "mods/reeses-sodium-options.pw.toml",
+        "project": "reeses-sodium-options",
+        "lead": "settings-port",
+        "artifact": "reeses-sodium-options-fabric-1.8.3+mc1.21.4.jar",
+        "modrinth_version": "KoUrx3jJ",
+        "sha512": "42fd766fb3f4064938389599a53c3baad29e40e6ab9cdae9a4302eaa8b2daa96af9128978348549ef47122ecf2663b2e81e5155d01a4be4eba4d03c7e6974dba"
+      },
+      {
+        "identity": "mods/sodium-extra.pw.toml:6b01af4d87eb72acc41bd2d9807350040fa8a16296806c788ed3cbcbd81f3cd2",
+        "filename": "mods/sodium-extra.pw.toml",
+        "project": "sodium-extra",
+        "lead": "settings-and-render-port",
+        "artifact": "sodium-extra-fabric-0.6.0+mc1.21.1.jar",
+        "modrinth_version": "anDafurZ",
+        "sha512": "fa7fa78b5d4ef19eff4b3e711f5c79cb54e71c55c6af43fa6867c86e3e54be5045a681b809b8482227c5bda4da4afdce6f30b91e8021d3fae7e34be252b9c972"
+      },
+      {
+        "identity": "mods/sodium.pw.toml:15df6d21580f14c70ae237cbe794911101897664fdfd913ff47c6b39cb671d11",
+        "filename": "mods/sodium.pw.toml",
+        "project": "sodium",
+        "lead": "renderer",
+        "artifact": "sodium-fabric-0.6.13+mc1.21.1.jar",
+        "modrinth_version": "u1OEbNKx",
+        "sha512": "13032e064c554fc8671573dadb07bc70e6ea2f68706c65c086c4feb1d2f664346a3414cbf9d1367b42b8d063a35e40f2f967ef9af31642e1f0093b852161fe91"
+      }
+    ],
+    "unmapped": 34
+  },
+  {
+    "name": "Enigmatica 10",
+    "version": "1.33.0",
+    "target": "1.21.1-neoforge",
+    "source": "https://raw.githubusercontent.com/EnigmaticaModpacks/Enigmatica10/master/MODLIST.md",
+    "local": "en10.md",
+    "format": "curseforge-modlist",
+    "records": 313,
+    "normalized_sha256": "e0c28ef50eac2ecb0adeb760fa4ebb61e20484e3e10808b9f55b61bee2c242e9",
+    "leads": [
+      {
+        "identity": "cf:better-fps-render-distance:8319712",
+        "filename": "betterfpsdist-1.21.1-6.1.jar",
+        "project": "better-fps-render-distance",
+        "lead": "view-distance-test"
+      },
+      {
+        "identity": "cf:cable-facades:8734901",
+        "filename": "cable_facades-1.21.1-NeoForge-2.1.4.jar",
+        "project": "cable-facades",
+        "lead": "mesh-api"
+      },
+      {
+        "identity": "cf:codechicken-lib-1-8:8491811",
+        "filename": "CodeChickenLib-1.21.1-4.6.1.529.jar",
+        "project": "codechicken-lib-1-8",
+        "lead": "model-api-test"
+      },
+      {
+        "identity": "cf:create:7963363",
+        "filename": "create-1.21.1-6.0.10.jar",
+        "project": "create",
+        "lead": "inspect-nested"
+      },
+      {
+        "identity": "cf:ctm:5587515",
+        "filename": "CTM-1.21-1.2.1+3.jar",
+        "project": "ctm",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "cf:embeddium:6118392",
+        "filename": "embeddium-1.0.15+mc1.21.1.jar",
+        "project": "embeddium",
+        "lead": "renderer"
+      },
+      {
+        "identity": "cf:ferritecore:7524151",
+        "filename": "ferritecore-7.0.3-neoforge.jar",
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "cf:fusion-connected-textures:8942891",
+        "filename": "fusion-1.3.15b-neoforge-mc1.21.1.jar",
+        "project": "fusion-connected-textures",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "cf:irisshaders:6661598",
+        "filename": "iris-neoforge-1.8.12+mc1.21.1.jar",
+        "project": "irisshaders",
+        "lead": "shader-provider"
+      },
+      {
+        "identity": "cf:modernfix:8774737",
+        "filename": "modernfix-neoforge-5.27.24+mc1.21.1.jar",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test"
+      },
+      {
+        "identity": "cf:supplementaries:8852720",
+        "filename": "supplementaries-1.21.1-3.9.9-neoforge.jar",
+        "project": "supplementaries",
+        "lead": "block-entity-test"
+      }
+    ],
+    "unmapped": 302
+  },
+  {
+    "name": "Create: Above and Beyond",
+    "version": "1.3",
+    "target": "1.16.5-forge",
+    "source": "https://raw.githubusercontent.com/simibubi/Above-and-Beyond/main/manifest.json",
+    "local": "caa.json",
+    "format": "curseforge-manifest",
+    "records": 136,
+    "normalized_sha256": "7949edbbd6d3437fbc9613ffe53452f4e14c9ed7035a7633e04bb1cc86c016b1",
+    "leads": [
+      {
+        "identity": "cf:429235:3485636",
+        "required": true,
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "cf:486392:3535459",
+        "required": true,
+        "project": "flywheel",
+        "lead": "wheel-provider"
+      },
+      {
+        "identity": "cf:328085:3536025",
+        "required": true,
+        "project": "create",
+        "lead": "inspect-nested"
+      },
+      {
+        "identity": "cf:242818:3553742",
+        "required": true,
+        "project": "codechicken-lib-1-8",
+        "lead": "model-api-test"
+      },
+      {
+        "identity": "cf:412082:3544548",
+        "required": true,
+        "project": "supplementaries",
+        "lead": "block-entity-test"
+      }
+    ],
+    "unmapped": 131
+  },
+  {
+    "name": "All the Mods 9",
+    "version": "main, Forge 47.4.0",
+    "target": "1.20.1-forge",
+    "source": "https://raw.githubusercontent.com/AllTheMods/ATM-9/main/config/crash_assistant/modlist.json",
+    "local": "atm9.json",
+    "format": "crash-assistant",
+    "records": 433,
+    "normalized_sha256": "f44a83f5372d61a7230e402ccc0fe8d0ded1974e6943d0dba769c8dd20e1c408",
+    "leads": [
+      {
+        "identity": "ca:[\"CodeChickenLib-1.20.1-4.4.0.516-universal.jar\",\"codechickenlib\",\"4.4.0.516\",\"\"]",
+        "filename": "CodeChickenLib-1.20.1-4.4.0.516-universal.jar",
+        "reported_id": "codechickenlib",
+        "version": "4.4.0.516",
+        "project": "codechickenlib",
+        "lead": "model-api-test"
+      },
+      {
+        "identity": "ca:[\"colorwheel-forge-1.0.0+mc1.20.1.jar\",\"colorwheel\",\"1.0.0+mc1.20.1\",\"\"]",
+        "filename": "colorwheel-forge-1.0.0+mc1.20.1.jar",
+        "reported_id": "colorwheel",
+        "version": "1.0.0+mc1.20.1",
+        "project": "colorwheel",
+        "lead": "wheel-provider"
+      },
+      {
+        "identity": "ca:[\"create-1.20.1-6.0.6.jar\",\"create\",\"6.0.6\",\"\"]",
+        "filename": "create-1.20.1-6.0.6.jar",
+        "reported_id": "create",
+        "version": "6.0.6",
+        "project": "create",
+        "lead": "inspect-nested"
+      },
+      {
+        "identity": "ca:[\"embeddium-0.3.31+mc1.20.1.jar\",\"embeddium\",\"0.3.31+mc1.20.1\",\"\"]",
+        "filename": "embeddium-0.3.31+mc1.20.1.jar",
+        "reported_id": "embeddium",
+        "version": "0.3.31+mc1.20.1",
+        "project": "embeddium",
+        "lead": "renderer"
+      },
+      {
+        "identity": "ca:[\"entityculling-forge-1.9.0-mc1.20.1.jar\",\"entityculling\",\"1.9.0\",\"\"]",
+        "filename": "entityculling-forge-1.9.0-mc1.20.1.jar",
+        "reported_id": "entityculling",
+        "version": "1.9.0",
+        "project": "entityculling",
+        "lead": "entity-visibility-test"
+      },
+      {
+        "identity": "ca:[\"ferritecore-6.0.1-forge.jar\",\"ferritecore\",\"6.0.1\",\"\"]",
+        "filename": "ferritecore-6.0.1-forge.jar",
+        "reported_id": "ferritecore",
+        "version": "6.0.1",
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "ca:[\"fusion-1.2.11a-forge-mc1.20.1.jar\",\"fusion\",\"1.2.11+a\",\"\"]",
+        "filename": "fusion-1.2.11a-forge-mc1.20.1.jar",
+        "reported_id": "fusion",
+        "version": "1.2.11+a",
+        "project": "fusion",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "ca:[\"mekalus-mc1.20.1-1.8.0.1.jar\",\"oculus\",\"1.8.0.1\",\"\"]",
+        "filename": "mekalus-mc1.20.1-1.8.0.1.jar",
+        "reported_id": "oculus",
+        "version": "1.8.0.1",
+        "project": "mekalus",
+        "lead": "shader-provider-id-check"
+      },
+      {
+        "identity": "ca:[\"modernfix-forge-5.24.4+mc1.20.1.jar\",\"modernfix\",\"5.24.4+mc1.20.1\",\"\"]",
+        "filename": "modernfix-forge-5.24.4+mc1.20.1.jar",
+        "reported_id": "modernfix",
+        "version": "5.24.4+mc1.20.1",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test"
+      },
+      {
+        "identity": "ca:[\"oculus-mc1.20.1-1.8.0.jar\",\"oculus\",\"1.8.0\",\"\"]",
+        "filename": "oculus-mc1.20.1-1.8.0.jar",
+        "reported_id": "oculus",
+        "version": "1.8.0",
+        "project": "oculus",
+        "lead": "shader-provider"
+      },
+      {
+        "identity": "ca:[\"sodiumdynamiclights-forge-1.0.10-1.20.1.jar\",\"sodiumdynamiclights\",\"1.0.9\",\"\"]",
+        "filename": "sodiumdynamiclights-forge-1.0.10-1.20.1.jar",
+        "reported_id": "sodiumdynamiclights",
+        "version": "1.0.9",
+        "project": "sodiumdynamiclights",
+        "lead": "dynamic-lighting"
+      },
+      {
+        "identity": "ca:[\"sodiumoptionsapi-forge-1.0.10-1.20.1.jar\",\"sodiumoptionsapi\",\"1.0.10\",\"\"]",
+        "filename": "sodiumoptionsapi-forge-1.0.10-1.20.1.jar",
+        "reported_id": "sodiumoptionsapi",
+        "version": "1.0.10",
+        "project": "sodiumoptionsapi",
+        "lead": "settings-api"
+      },
+      {
+        "identity": "ca:[\"supplementaries-1.20-3.1.40.jar\",\"supplementaries\",\"1.20-3.1.40\",\"\"]",
+        "filename": "supplementaries-1.20-3.1.40.jar",
+        "reported_id": "supplementaries",
+        "version": "1.20-3.1.40",
+        "project": "supplementaries",
+        "lead": "block-entity-test"
+      }
+    ],
+    "unmapped": 420
+  },
+  {
+    "name": "All the Mods 10",
+    "version": "main, NeoForge 21.1.268",
+    "target": "1.21.1-neoforge",
+    "source": "https://raw.githubusercontent.com/AllTheMods/ATM-10/main/config/crash_assistant/modlist.json",
+    "local": "atm10.json",
+    "format": "crash-assistant",
+    "records": 494,
+    "normalized_sha256": "75977d25049e68cca9def5d5f87289c7ebd927ed292b71065f361e9ffebc6bc1",
+    "leads": [
+      {
+        "identity": "ca:[\"CodeChickenLib-1.21.1-4.6.1.529.jar\",\"codechickenlib\",\"4.6.1.529\",\"354d850ca72568b88d67e3c903efced7e62dc90f\"]",
+        "filename": "CodeChickenLib-1.21.1-4.6.1.529.jar",
+        "sha1": "354d850ca72568b88d67e3c903efced7e62dc90f",
+        "reported_id": "codechickenlib",
+        "version": "4.6.1.529",
+        "project": "codechickenlib",
+        "lead": "model-api-test"
+      },
+      {
+        "identity": "ca:[\"colorwheel-neoforge-1.3.3-mc1.21.1.jar\",\"colorwheel\",\"1.3.3+mc1.21.1\",\"e23a8b2ca78420b438d48a945c9e9e5ae4351f65\"]",
+        "filename": "colorwheel-neoforge-1.3.3-mc1.21.1.jar",
+        "sha1": "e23a8b2ca78420b438d48a945c9e9e5ae4351f65",
+        "reported_id": "colorwheel",
+        "version": "1.3.3+mc1.21.1",
+        "project": "colorwheel",
+        "lead": "wheel-provider"
+      },
+      {
+        "identity": "ca:[\"colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar\",\"colorwheel_patcher\",\"1.0.5+mc1.21.1\",\"0e63780e5b8af294bf58609ac866b9866ab9537b\"]",
+        "filename": "colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar",
+        "sha1": "0e63780e5b8af294bf58609ac866b9866ab9537b",
+        "reported_id": "colorwheel_patcher",
+        "version": "1.0.5+mc1.21.1",
+        "project": "colorwheel-patcher",
+        "lead": "shader-consumer"
+      },
+      {
+        "identity": "ca:[\"copycats-3.0.11-mc.1.21.1-neoforge.jar\",\"copycats\",\"3.0.11+mc.1.21.1-neoforge\",\"020a921b43794bb2172d48a5e6ec4a4f56a681b9\"]",
+        "filename": "copycats-3.0.11-mc.1.21.1-neoforge.jar",
+        "sha1": "020a921b43794bb2172d48a5e6ec4a4f56a681b9",
+        "reported_id": "copycats",
+        "version": "3.0.11+mc.1.21.1-neoforge",
+        "project": "copycats",
+        "lead": "tint-and-occlusion-test"
+      },
+      {
+        "identity": "ca:[\"create-1.21.1-6.0.10.jar\",\"create\",\"6.0.10\",\"0e97e49837bed766e6f28a4c95b04885d6acc353\"]",
+        "filename": "create-1.21.1-6.0.10.jar",
+        "sha1": "0e97e49837bed766e6f28a4c95b04885d6acc353",
+        "reported_id": "create",
+        "version": "6.0.10",
+        "project": "create",
+        "lead": "inspect-nested"
+      },
+      {
+        "identity": "ca:[\"CTM-1.21-1.2.1+3.jar\",\"ctm\",\"1.21-1.2.1+3\",\"284232c08d3b999f05417761a3efba9b08ba20a7\"]",
+        "filename": "CTM-1.21-1.2.1+3.jar",
+        "sha1": "284232c08d3b999f05417761a3efba9b08ba20a7",
+        "reported_id": "ctm",
+        "version": "1.21-1.2.1+3",
+        "project": "ctm",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "ca:[\"ferritecore-7.0.3-neoforge.jar\",\"ferritecore\",\"7.0.3\",\"9563692efb708b6b568df27a01ec52f6311928ef\"]",
+        "filename": "ferritecore-7.0.3-neoforge.jar",
+        "sha1": "9563692efb708b6b568df27a01ec52f6311928ef",
+        "reported_id": "ferritecore",
+        "version": "7.0.3",
+        "project": "ferritecore",
+        "lead": "model-memory-test"
+      },
+      {
+        "identity": "ca:[\"fusion-1.3.18-neoforge-mc1.21.1.jar\",\"fusion\",\"1.3.18\",\"ffe20b476d65a70361e31f7a7972c395f9adfd3c\"]",
+        "filename": "fusion-1.3.18-neoforge-mc1.21.1.jar",
+        "sha1": "ffe20b476d65a70361e31f7a7972c395f9adfd3c",
+        "reported_id": "fusion",
+        "version": "1.3.18",
+        "project": "fusion",
+        "lead": "connected-texture-test"
+      },
+      {
+        "identity": "ca:[\"ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar\",\"immediatelyfast\",\"1.6.15+1.21.1\",\"f991166f7c82b493481c876e3c83c9fac4159671\"]",
+        "filename": "ImmediatelyFast-NeoForge-1.6.15+1.21.1.jar",
+        "sha1": "f991166f7c82b493481c876e3c83c9fac4159671",
+        "reported_id": "immediatelyfast",
+        "version": "1.6.15+1.21.1",
+        "project": "immediatelyfast",
+        "lead": "batching-test"
+      },
+      {
+        "identity": "ca:[\"iris-neoforge-1.8.14-beta.1+mc1.21.1.jar\",\"iris\",\"1.8.14-beta.1+mc1.21.1\",\"1bd129cf7bce65d6b1c0543045f0620c98a0f885\"]",
+        "filename": "iris-neoforge-1.8.14-beta.1+mc1.21.1.jar",
+        "sha1": "1bd129cf7bce65d6b1c0543045f0620c98a0f885",
+        "reported_id": "iris",
+        "version": "1.8.14-beta.1+mc1.21.1",
+        "project": "iris",
+        "lead": "shader-provider"
+      },
+      {
+        "identity": "ca:[\"modernfix-neoforge-5.28.0-mc1.21.1.jar\",\"modernfix\",\"5.28.0+mc1.21.1\",\"394ceee6751bb4139972337828d6b2fb61272a85\"]",
+        "filename": "modernfix-neoforge-5.28.0-mc1.21.1.jar",
+        "sha1": "394ceee6751bb4139972337828d6b2fb61272a85",
+        "reported_id": "modernfix",
+        "version": "5.28.0+mc1.21.1",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test"
+      },
+      {
+        "identity": "ca:[\"sodium-extra-neoforge-0.9.5+mc1.21.1.jar\",\"sodium_extra\",\"0.9.5+mc1.21.1\",\"6ca433df0ad08ce8413582e75dcae7619414a068\"]",
+        "filename": "sodium-extra-neoforge-0.9.5+mc1.21.1.jar",
+        "sha1": "6ca433df0ad08ce8413582e75dcae7619414a068",
+        "reported_id": "sodium_extra",
+        "version": "0.9.5+mc1.21.1",
+        "project": "sodium-extra",
+        "lead": "settings-and-render-port"
+      },
+      {
+        "identity": "ca:[\"sodium-neoforge-0.8.13+mc1.21.1.jar\",\"sodium\",\"0.8.13+mc1.21.1\",\"1757289be21ed18db5b0d90703fa3db1b2de5693\"]",
+        "filename": "sodium-neoforge-0.8.13+mc1.21.1.jar",
+        "sha1": "1757289be21ed18db5b0d90703fa3db1b2de5693",
+        "reported_id": "sodium",
+        "version": "0.8.13+mc1.21.1",
+        "project": "sodium",
+        "lead": "renderer"
+      },
+      {
+        "identity": "ca:[\"supplementaries-1.21.1-4.1.7-neoforge.jar\",\"supplementaries\",\"1.21.1-4.1.7\",\"d83da9f46b2125f6ebb9a9161db25e674b29e54c\"]",
+        "filename": "supplementaries-1.21.1-4.1.7-neoforge.jar",
+        "sha1": "d83da9f46b2125f6ebb9a9161db25e674b29e54c",
+        "reported_id": "supplementaries",
+        "version": "1.21.1-4.1.7",
+        "project": "supplementaries",
+        "lead": "block-entity-test"
+      }
+    ],
+    "unmapped": 480
+  },
+  {
+    "name": "Adrenaline",
+    "version": "26.6.0+mc1.20.1.fabric",
+    "target": "1.20.1-fabric",
+    "source": "https://raw.githubusercontent.com/skywardmc/adrenaline/dist/versions/fabric/1.20.1/index.toml",
+    "local": "adrenaline1.20.1.toml",
+    "index_sha256": "506265c6d107708eca6e46a41128dfa47f57cb797523c107c4ee258d5c35370f",
+    "format": "packwiz",
+    "records": 30,
+    "normalized_sha256": "6ac1bfc54bfb3dfcc5ae7360ff7da50b6f2435495207d9d15c12734669df7261",
+    "leads": [
+      {
+        "identity": "mods/entityculling.pw.toml:0c1673810c3a7529d84be3c3e16bee2e2593a20606071dac429306aabb7425a0",
+        "filename": "mods/entityculling.pw.toml",
+        "project": "entityculling",
+        "lead": "entity-visibility-test",
+        "artifact": "entityculling-fabric-1.12.3-mc1.20.1.jar",
+        "modrinth_version": "UwqQdksx",
+        "sha512": "c24065afacec6612e251171f4d2625ff3a75e6b916fa8482b48fce77b1fba3688c85bd939b4d113cdeb1fa7560ce160267cff38ad42a4c58c706ebdf61f4a47b"
+      },
+      {
+        "identity": "mods/immediatelyfast.pw.toml:51b79a1eacb4f15f1626c802137c95b0a4316fefb540e6ec31cf81118b91c20b",
+        "filename": "mods/immediatelyfast.pw.toml",
+        "project": "immediatelyfast",
+        "lead": "batching-test",
+        "artifact": "ImmediatelyFast-Fabric-1.5.5+1.20.4.jar",
+        "modrinth_version": "iwYUrQJO",
+        "sha512": "8733e4f1fcd64581979f93f2580ae9f530e64ba21e90b2a46d4c1bdcb802e5a53a49a160e4dae06ec9e4d7829ea34715c9c9e1c2bfd7238b4de7fccfbc482ffd"
+      },
+      {
+        "identity": "mods/indium.pw.toml:cb85864ff2d3936a5ab4f7e7ccf763dbda0153412ba52c95a63b29677a012aaf",
+        "filename": "mods/indium.pw.toml",
+        "project": "indium",
+        "lead": "fabric-renderer-api",
+        "artifact": "indium-1.0.36+mc1.20.1.jar",
+        "modrinth_version": "nQHYSjxO",
+        "sha512": "7c5a1851f1fc08ae69318e151d07151fabba6cda2a24616c9251e1a4e5b969453e88b97d60f926271d60e3511bfc6fa05a64a108466efb7f29bec4519547e0c9"
+      },
+      {
+        "identity": "mods/modernfix.pw.toml:0d438cc5a467aae6a9aa439a4547f990dfbaa4dc4e7bf5dbabf6d6e839411e83",
+        "filename": "mods/modernfix.pw.toml",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test",
+        "artifact": "modernfix-fabric-5.25.2+mc1.20.1.jar",
+        "modrinth_version": "rPmgLeZC",
+        "sha512": "878e39d182767ffd08ad6a3539fae780739129db133abe02b9b73dc3df6e1ac9ddbe509620356b0aae5e7bfbed535d0e18741703334317a16fefef820269da2d"
+      },
+      {
+        "identity": "mods/sodium.pw.toml:ecf8e1df2361e5f1d090f83eee16c449ff1021dfb2da46474a72726406d5d535",
+        "filename": "mods/sodium.pw.toml",
+        "project": "sodium",
+        "lead": "renderer",
+        "artifact": "sodium-fabric-0.5.13+mc1.20.1.jar",
+        "modrinth_version": "OihdIimA",
+        "sha512": "81c64f9c2d3402dfa43ee54d8f5a054f5243bfb08984e3addcab9fe885073c79c43c1c8c41e8f30b625d26a656f82a8e5f370bbbbf222ff1c08f4b324edb7ea4"
+      }
+    ],
+    "unmapped": 25
+  },
+  {
+    "name": "Adrenaline",
+    "version": "26.5.1+mc1.21.1.fabric",
+    "target": "1.21.1-fabric",
+    "source": "https://raw.githubusercontent.com/skywardmc/adrenaline/dist/versions/fabric/1.21.1/index.toml",
+    "local": "adrenaline1.21.1.toml",
+    "index_sha256": "6129c95f582ecbecbb4a1ec46c2ee5bcac03ef2c24a062329be43d0604d5d6f9",
+    "format": "packwiz",
+    "records": 30,
+    "normalized_sha256": "883fd1234a02d68aa8ea44cea4e71dc369ac710a246410ac9023c229f1d93924",
+    "leads": [
+      {
+        "identity": "mods/better-block-entities.pw.toml:82b91651e37e154e82eeedee46044e0d95affd761343f6cca07f3ba3697ef806",
+        "filename": "mods/better-block-entities.pw.toml",
+        "project": "better-block-entities",
+        "lead": "block-entity-test",
+        "artifact": "bbe-fabric-1.3.4+mc1.21.1.jar",
+        "modrinth_version": "pK7WAKWZ",
+        "sha512": "ddb149fb30a85cf5d1b0a32c6453aed25ad4138027fbdce23191a7c64c2a62d66cf29f35cae29e1542b4f8977334fe5c2ad67a097ffe000d1195db7a8d8773bd"
+      },
+      {
+        "identity": "mods/entityculling.pw.toml:da65b584b0a4c366e83d8acf81824ac1244ddda206c4a202d19ed3b08413e4ae",
+        "filename": "mods/entityculling.pw.toml",
+        "project": "entityculling",
+        "lead": "entity-visibility-test"
+      },
+      {
+        "identity": "mods/immediatelyfast.pw.toml:10930324bc5d409d8d557b003a1b7eaf1af00dc336db8f7aea877335f0748aa1",
+        "filename": "mods/immediatelyfast.pw.toml",
+        "project": "immediatelyfast",
+        "lead": "batching-test"
+      },
+      {
+        "identity": "mods/modernfix.pw.toml:b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224",
+        "filename": "mods/modernfix.pw.toml",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test",
+        "artifact": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+        "modrinth_version": "NnNX8LBn",
+        "sha512": "dc67d6e023e1fcdeaf7837917c477cba212c611dfc2463c6ea021319c644087c79b477e0ea8194e113ddd7332fd5c6d82baa47c291eaac7f4a86252507b4e19f"
+      },
+      {
+        "identity": "mods/sodium.pw.toml:869af67848bf3b9ba4384bc9fb0cbe303d35263bd8de75eeabcba796edf4d7c6",
+        "filename": "mods/sodium.pw.toml",
+        "project": "sodium",
+        "lead": "renderer"
+      }
+    ],
+    "unmapped": 25
+  },
+  {
+    "name": "Additive",
+    "version": "26.6.0+mc1.20.1.fabric",
+    "target": "1.20.1-fabric",
+    "source": "https://raw.githubusercontent.com/skywardmc/additive/dist/versions/fabric/1.20.1/index.toml",
+    "local": "additive1.20.1.toml",
+    "index_sha256": "1e3b30e7fce7fb7fb6c94765deef49831d48f139089cdb27739333ca9dc0869f",
+    "format": "packwiz",
+    "records": 62,
+    "normalized_sha256": "876ddd680c75263743e0ebcf335357f87e96871aee47b48b0454962278dd5fb0",
+    "leads": [
+      {
+        "identity": "mods/continuity.pw.toml:ca80c5f6b0faca95bbc06192a3da36446ff396b5e6e0304f6779269b60bbdd9d",
+        "filename": "mods/continuity.pw.toml",
+        "project": "continuity",
+        "lead": "connected-texture-test",
+        "artifact": "continuity-3.0.0+1.20.1.jar",
+        "modrinth_version": "qGTDcjHM",
+        "sha512": "7205cae3c534fd5d5328a9659146911381c06e54da995aabd11745ad72def5bd5120b7cb792fab2e8dcaa4670c23bdba21079b8f6da94152cfc6ea4b415edcbf"
+      },
+      {
+        "identity": "mods/cubes-without-borders.pw.toml:b1df0ead612af600f4ac39f791f854ab3d3f7cf6b21bc3c7e9d9c1b46a14d77c",
+        "filename": "mods/cubes-without-borders.pw.toml",
+        "project": "cubes-without-borders",
+        "lead": "fullscreen-settings",
+        "artifact": "cwb-5.0.0+1.20.0.fabric.jar",
+        "modrinth_version": "tjtmtBtH",
+        "sha512": "9538898ee85a38555dc3027684c109d2ce44e296fde4337ac18ad527e3295f0c786a89d0fdca71e50bc2980d8f9584693599b92a4482ab6afad2e12f4b2f7c66"
+      },
+      {
+        "identity": "mods/entity-model-features.pw.toml:d0ab9a55b9377510eb8cc02cf17e948f9c0c70e0a87e4e805847d9b776dcc705",
+        "filename": "mods/entity-model-features.pw.toml",
+        "project": "entity-model-features",
+        "lead": "entity-model",
+        "artifact": "entity_model_features-3.3.16-1.20.1-fabric.jar",
+        "modrinth_version": "qMn4Fs8G",
+        "sha512": "ad6690eef07936389fe9ab54eaa2e5cc3979c87eec2500ef06f5001ae942428bd10b75a49ecb1a1295ba3897284cc9ea477aa6f91959c06f0ad6780963c68a2d"
+      },
+      {
+        "identity": "mods/entityculling.pw.toml:0c1673810c3a7529d84be3c3e16bee2e2593a20606071dac429306aabb7425a0",
+        "filename": "mods/entityculling.pw.toml",
+        "project": "entityculling",
+        "lead": "entity-visibility-test",
+        "artifact": "entityculling-fabric-1.12.3-mc1.20.1.jar",
+        "modrinth_version": "UwqQdksx",
+        "sha512": "c24065afacec6612e251171f4d2625ff3a75e6b916fa8482b48fce77b1fba3688c85bd939b4d113cdeb1fa7560ce160267cff38ad42a4c58c706ebdf61f4a47b"
+      },
+      {
+        "identity": "mods/entitytexturefeatures.pw.toml:3347632f8855fbf13d54bd9118622651fce14e823a05bfb2c411ca516d7e7ae9",
+        "filename": "mods/entitytexturefeatures.pw.toml",
+        "project": "entitytexturefeatures",
+        "lead": "entity-texture",
+        "artifact": "entity_texture_features-7.2.9-1.20.1-fabric.jar",
+        "modrinth_version": "weMHSltx",
+        "sha512": "4c9f5c9e1c8b55ac299b82b5649152727fbbf9288803c035df7253b6e4bfd5e999742b87837894b16888cea59e6c4d48b1ae27aafed0b441de34f0ac35c0e5ae"
+      },
+      {
+        "identity": "mods/immediatelyfast.pw.toml:51b79a1eacb4f15f1626c802137c95b0a4316fefb540e6ec31cf81118b91c20b",
+        "filename": "mods/immediatelyfast.pw.toml",
+        "project": "immediatelyfast",
+        "lead": "batching-test",
+        "artifact": "ImmediatelyFast-Fabric-1.5.5+1.20.4.jar",
+        "modrinth_version": "iwYUrQJO",
+        "sha512": "8733e4f1fcd64581979f93f2580ae9f530e64ba21e90b2a46d4c1bdcb802e5a53a49a160e4dae06ec9e4d7829ea34715c9c9e1c2bfd7238b4de7fccfbc482ffd"
+      },
+      {
+        "identity": "mods/indium.pw.toml:cb85864ff2d3936a5ab4f7e7ccf763dbda0153412ba52c95a63b29677a012aaf",
+        "filename": "mods/indium.pw.toml",
+        "project": "indium",
+        "lead": "fabric-renderer-api",
+        "artifact": "indium-1.0.36+mc1.20.1.jar",
+        "modrinth_version": "nQHYSjxO",
+        "sha512": "7c5a1851f1fc08ae69318e151d07151fabba6cda2a24616c9251e1a4e5b969453e88b97d60f926271d60e3511bfc6fa05a64a108466efb7f29bec4519547e0c9"
+      },
+      {
+        "identity": "mods/iris.pw.toml:99efc9e805ce2888680d3cacb9be65733c6d4a8cfcb77e1976205f758db24346",
+        "filename": "mods/iris.pw.toml",
+        "project": "iris",
+        "lead": "shader-provider",
+        "artifact": "iris-1.7.6+mc1.20.1.jar",
+        "modrinth_version": "s5eFLITc",
+        "sha512": "f1337b0441c31269bd3bfcb28647d521326a83e73128c1ac8d065615f8a5a4ca1e8c96a468b356584236ece5b164ec8d8a52b1878064f4e391ecf4f32885e301"
+      },
+      {
+        "identity": "mods/lambdynamiclights.pw.toml:be7240c21a4acd8de01d7f6f93be18ca2a233917d32e6f6205f788432525a570",
+        "filename": "mods/lambdynamiclights.pw.toml",
+        "project": "lambdynamiclights",
+        "lead": "dynamic-lighting",
+        "artifact": "lambdynamiclights-4.4.0+1.20.1.jar",
+        "modrinth_version": "AQfTnYyJ",
+        "sha512": "65f297e32ba3a72537b22730dfbe8dac9ce1ba33e62c2ddf85302b8a5131dd1fe92cca151673599c0b6adeb4ec5bd254f2cfdde66c3ca909f08e9319ebfacb56"
+      },
+      {
+        "identity": "mods/modernfix.pw.toml:0d438cc5a467aae6a9aa439a4547f990dfbaa4dc4e7bf5dbabf6d6e839411e83",
+        "filename": "mods/modernfix.pw.toml",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test",
+        "artifact": "modernfix-fabric-5.25.2+mc1.20.1.jar",
+        "modrinth_version": "rPmgLeZC",
+        "sha512": "878e39d182767ffd08ad6a3539fae780739129db133abe02b9b73dc3df6e1ac9ddbe509620356b0aae5e7bfbed535d0e18741703334317a16fefef820269da2d"
+      },
+      {
+        "identity": "mods/polytone.pw.toml:a66d85f9486c355e0184abdb0cba2df39c28760611c406b347f0c8c86efea0f5",
+        "filename": "mods/polytone.pw.toml",
+        "project": "polytone",
+        "lead": "tint-and-lighting-test",
+        "artifact": "polytone-1.20-3.5.26-fabric.jar",
+        "modrinth_version": "vDB2gv9o",
+        "sha512": "3d71b111ea216755ee35936649e926cb075cbfd7a5e05093a265c5a4bffd0cef369ee5d8768dee42a2d71908a2e95956a139d991c4a71f542cbe9a0796fd8172"
+      },
+      {
+        "identity": "mods/reeses-sodium-options.pw.toml:0f9916dcded3aac68d56113e9617bbe3db5ec9036bd9bba784bc40a961b0c9f0",
+        "filename": "mods/reeses-sodium-options.pw.toml",
+        "project": "reeses-sodium-options",
+        "lead": "settings-port",
+        "artifact": "reeses_sodium_options-1.7.2+mc1.20.1-build.101.jar",
+        "modrinth_version": "Rc9pkPug",
+        "sha1": "206f1b01b99ac3df99ddd84ed96b466a8700412d"
+      },
+      {
+        "identity": "mods/sodium-extra.pw.toml:8ad07191dfdea31249b4416a390c1cdf1d4ff1938cf9f8a617f98f7a08c5356c",
+        "filename": "mods/sodium-extra.pw.toml",
+        "project": "sodium-extra",
+        "lead": "settings-and-render-port",
+        "artifact": "sodium-extra-0.5.9+mc1.20.1.jar",
+        "modrinth_version": "mDbF0LZT",
+        "sha512": "c47b765f8e062ca7e3471fe5e74aabdf56160d5b67b64dfcca8c177ede914715097ae4e94defe2a6b02bf86ccba1e7bf471073c71bb126e51adf21e54c5864e3"
+      },
+      {
+        "identity": "mods/sodium.pw.toml:ecf8e1df2361e5f1d090f83eee16c449ff1021dfb2da46474a72726406d5d535",
+        "filename": "mods/sodium.pw.toml",
+        "project": "sodium",
+        "lead": "renderer",
+        "artifact": "sodium-fabric-0.5.13+mc1.20.1.jar",
+        "modrinth_version": "OihdIimA",
+        "sha512": "81c64f9c2d3402dfa43ee54d8f5a054f5243bfb08984e3addcab9fe885073c79c43c1c8c41e8f30b625d26a656f82a8e5f370bbbbf222ff1c08f4b324edb7ea4"
+      }
+    ],
+    "unmapped": 48
+  },
+  {
+    "name": "Additive",
+    "version": "26.6.0+mc1.21.1.fabric",
+    "target": "1.21.1-fabric",
+    "source": "https://raw.githubusercontent.com/skywardmc/additive/dist/versions/fabric/1.21.1/index.toml",
+    "local": "additive1.21.1.toml",
+    "index_sha256": "03af726e18183fe40fea49c66e91caafbe0373afd3617b0aca8eb03b964a8e3c",
+    "format": "packwiz",
+    "records": 61,
+    "normalized_sha256": "005e3377753e4e01f59255868baff99b46ec7b0488f66baa6dded2a219faaacf",
+    "leads": [
+      {
+        "identity": "mods/better-block-entities.pw.toml:82b91651e37e154e82eeedee46044e0d95affd761343f6cca07f3ba3697ef806",
+        "filename": "mods/better-block-entities.pw.toml",
+        "project": "better-block-entities",
+        "lead": "block-entity-test",
+        "artifact": "bbe-fabric-1.3.4+mc1.21.1.jar",
+        "modrinth_version": "pK7WAKWZ",
+        "sha512": "ddb149fb30a85cf5d1b0a32c6453aed25ad4138027fbdce23191a7c64c2a62d66cf29f35cae29e1542b4f8977334fe5c2ad67a097ffe000d1195db7a8d8773bd"
+      },
+      {
+        "identity": "mods/continuity.pw.toml:4f97764f3cb4c74f84afbe32cf8a1d2cefecda129c0f1441906562dcb8f2b8cb",
+        "filename": "mods/continuity.pw.toml",
+        "project": "continuity",
+        "lead": "connected-texture-test",
+        "artifact": "continuity-3.0.0+1.21.jar",
+        "modrinth_version": "kSPJ4hQv",
+        "sha512": "3601ddb50f19142c087d32525bc0afcfb5f49a2e7477b6645a98ec191218739fdf3c6ac95cd298e826eb34fc533af43bb0e78c64e51292866ecabade4d14b13a"
+      },
+      {
+        "identity": "mods/cubes-without-borders.pw.toml:cd36c4dfe665aef808b84f2de77b052190774b8ad4cd2c482136af73b61359db",
+        "filename": "mods/cubes-without-borders.pw.toml",
+        "project": "cubes-without-borders",
+        "lead": "fullscreen-settings",
+        "artifact": "cwb-5.0.0+1.21.0.fabric.jar",
+        "modrinth_version": "OXBuueAR",
+        "sha512": "d03eae76e3e08b022a1a43403e285689661976d548dd32bb53260a1e733f02a1e2ccfbc2eb69ae37560ec1a2e1795cb1fb808c77e9d69fac0c50ddaefe5eb2fb"
+      },
+      {
+        "identity": "mods/entity-model-features.pw.toml:74b63a6b640e25454b39735ded338f11946df6e8614b1aebbbf1d49a94387526",
+        "filename": "mods/entity-model-features.pw.toml",
+        "project": "entity-model-features",
+        "lead": "entity-model",
+        "artifact": "entity_model_features-3.3.16-1.21-fabric.jar",
+        "modrinth_version": "NZ6CBwrX",
+        "sha512": "ac9f286cefa49cc61ba27dfb8784cf3911c9795875990fcc992e96e97d37f235881249f8631ae645a0be54c8ebc6f7d607c5575e74316f2b085cf70e97b9de95"
+      },
+      {
+        "identity": "mods/entityculling.pw.toml:56e20bed055b5d1c88b1f5589b949f41e80a0504da3cdf9960fcc38d5ba0ffe9",
+        "filename": "mods/entityculling.pw.toml",
+        "project": "entityculling",
+        "lead": "entity-visibility-test",
+        "artifact": "entityculling-fabric-1.12.3-mc1.21.1.jar",
+        "modrinth_version": "THpz6wLh",
+        "sha512": "f08e7df50ca264a45a125df707fa529af95f8bf31f4323a8c7c2c8a739cea93ceabcbcb6c3dc9ffe968a20141a3ca2f6d0cfadc18314cdc165480f231c40b5f0"
+      },
+      {
+        "identity": "mods/entitytexturefeatures.pw.toml:eb13ccf27073f311dd28581fc6681a060fda53f6d7359805f0a01e81955dedcd",
+        "filename": "mods/entitytexturefeatures.pw.toml",
+        "project": "entitytexturefeatures",
+        "lead": "entity-texture",
+        "artifact": "entity_texture_features-7.2.9-1.21-fabric.jar",
+        "modrinth_version": "khMCYMpZ",
+        "sha512": "9c0fade40d54fa2bc64fbb5e0f31b63589cadec5c5b8d5a8e158564a1cfceac04dd60b9436820ee978e35e48e3dda5725bdec72ecffaeee3bc9fe2d1f6f5ee38"
+      },
+      {
+        "identity": "mods/immediatelyfast.pw.toml:9a98d8e1a0e8453f43fa01b8c0c0de6b93058b4784c9c2f54f0fbda9588da682",
+        "filename": "mods/immediatelyfast.pw.toml",
+        "project": "immediatelyfast",
+        "lead": "batching-test",
+        "artifact": "ImmediatelyFast-Fabric-1.6.15+1.21.1.jar",
+        "modrinth_version": "aLnBqxFW",
+        "sha512": "d4ac2d574d80000cd59b0b362706a6f86778bfc717748dca854f05ee8d09ce158738488e58c6b8ee05d5e54017f05b6c66c3bcaa3fa357d38cbfd75893dda9f4"
+      },
+      {
+        "identity": "mods/iris.pw.toml:6ee94689dd67f0210e07feafac8140e8968bcbcd67defcfbdcd677cf78943900",
+        "filename": "mods/iris.pw.toml",
+        "project": "iris",
+        "lead": "shader-provider",
+        "artifact": "iris-fabric-1.8.14-beta.1+mc1.21.1.jar",
+        "modrinth_version": "bAo1Qhte",
+        "sha512": "a7fbb629793c52f0be8b049f787cb598879239b1ad8e1de62e103c8b9efff140e3232b93ef1f14e505d262897d8cf9505b1126396429ad4056bff969c8674e52"
+      },
+      {
+        "identity": "mods/lambdynamiclights.pw.toml:c7d45f1a6d26b76545e535c639b9b20981715c0a0a6275063353c9d25e12ef9f",
+        "filename": "mods/lambdynamiclights.pw.toml",
+        "project": "lambdynamiclights",
+        "lead": "dynamic-lighting",
+        "artifact": "lambdynamiclights-4.8.12+1.21.1.jar",
+        "modrinth_version": "bOIG2u1l",
+        "sha512": "53015918a84822896fb86bcd43e0d15c4e8550c157299463f2069b031a04ae41412028f5b57ec42814fd18c694a1735fc1f6ccc9647a00fdcb15033f9e7a0948"
+      },
+      {
+        "identity": "mods/modernfix.pw.toml:b9651d06e56ad51c1cdcf4b03b6a34328b7dc941f263ff92b189ee26a47cc224",
+        "filename": "mods/modernfix.pw.toml",
+        "project": "modernfix",
+        "lead": "renderer-interaction-test",
+        "artifact": "modernfix-fabric-5.25.1+mc1.21.1.jar",
+        "modrinth_version": "NnNX8LBn",
+        "sha512": "dc67d6e023e1fcdeaf7837917c477cba212c611dfc2463c6ea021319c644087c79b477e0ea8194e113ddd7332fd5c6d82baa47c291eaac7f4a86252507b4e19f"
+      },
+      {
+        "identity": "mods/polytone.pw.toml:ad628a8b8f3a46c1c7b51b99063654ee4dbcd62e0ca8c45eef4ddebcecc5f68b",
+        "filename": "mods/polytone.pw.toml",
+        "project": "polytone",
+        "lead": "tint-and-lighting-test",
+        "artifact": "polytone-1.21-5.3.8-fabric.jar",
+        "modrinth_version": "bBFR7qsr",
+        "sha512": "61fedf18e851422bdf855d5df712ed8816460d5dd8f55ca3f057520a1a7a3c10a3af73a97091797ef4cfed96d0e988a204bb9ab33ea1ecbf07186e68336f6f9f"
+      },
+      {
+        "identity": "mods/reeses-sodium-options.pw.toml:829fc96469fddf1d868eea73d7a79100dbe0d123c0f8e810fdfa8015f16ab5db",
+        "filename": "mods/reeses-sodium-options.pw.toml",
+        "project": "reeses-sodium-options",
+        "lead": "settings-port",
+        "artifact": "reeses-sodium-options-fabric-2.2.9+mc1.21.1.jar",
+        "modrinth_version": "LY0HYKHO",
+        "sha512": "f8c0cd9b1ebb35b32f2388328216570bd30745a42c825783255e8aec4d122fd5d3b19c9cbbf6ca5085e6df7e2d733da10cb49101a23bf418dd95226144907233"
+      },
+      {
+        "identity": "mods/sodium-extra.pw.toml:aa6ec353ee5a480e8d10c3e8ee1c6bffcadfe77e3a6f08b7eb0c928c027bf1fa",
+        "filename": "mods/sodium-extra.pw.toml",
+        "project": "sodium-extra",
+        "lead": "settings-and-render-port",
+        "artifact": "sodium-extra-fabric-0.9.7+mc1.21.1.jar",
+        "modrinth_version": "UsLjElKS",
+        "sha512": "18b5056217aa58d2660004ce4b4fd7074401bde1dd5aa4eb0be6b82905d0f025c9f9401b11d9dda41d23e34ca2fab851ebcc9f3545c943d009023038af9bb256"
+      },
+      {
+        "identity": "mods/sodium.pw.toml:4d96854edd65d5ce63304a3e04126be17a08a9c0c7de603eda3914524aa24164",
+        "filename": "mods/sodium.pw.toml",
+        "project": "sodium",
+        "lead": "renderer",
+        "artifact": "sodium-fabric-0.8.15+mc1.21.1.jar",
+        "modrinth_version": "P6SEPTir",
+        "sha512": "76c151defafcee9aedcdfaee142bc9ca426bd2b2cccd15994e10c5a4ed8d7e0c3e2b38466cd3b4810d125908a091576f6e5e9908be016dc62fb6c23843e4f8a0"
+      }
+    ],
+    "unmapped": 47
+  }
+]
